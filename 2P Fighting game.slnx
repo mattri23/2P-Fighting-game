@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="2P Fighting game/2P Fighting game.vcxproj" Id="7f7b008a-752e-4086-97ae-828ead164c66" />
+</Solution>
